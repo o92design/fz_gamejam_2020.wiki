@@ -18,3 +18,4 @@ This is very illegal and he has to avoid the police at all cost - even though he
 ## Art style
 1. Oversized Photoshoped Heads
 2. 3D modeled interactables
+3. 5,2 degrees perspective
